@@ -7,10 +7,8 @@ Go port of the Agent Skills reference tooling. It mirrors the Python `skills-ref
 
 ## Installation
 ```bash
-git clone https://github.com/rokku-c/skill-ref-go.git
-cd skill-ref-go
 # Install the CLI
-go install ./cmd/skills-ref
+go install github.com/rokku-c/skill-ref-go/cmd/skills-ref@latest
 ```
 The binary `skills-ref` lands in your `$GOBIN` (default `$GOPATH/bin`).
 
